@@ -2,10 +2,11 @@
 .Rhistory
 .RData
 .Ruserdata
+.Rprofile
+.secrets
+*.html
 cache/
 inputs/
 R/4.2/
 figures/
-.secrets
-.Rprofile
 tests/testdata/cbm_vars.rds

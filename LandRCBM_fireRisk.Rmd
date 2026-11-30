@@ -12,7 +12,6 @@ output:
     keep_md: yes
 editor_options:
   chunk_output_type: console
-bibliography: citations/references_LandRCBM_fireRisk.bib
 link-citations: true
 always_allow_html: true
 ---
@@ -63,7 +62,7 @@ of the two modules supplied it.
 ### Module inputs and parameters
 
 Describe input data required by the module and how to obtain it (e.g., directly from online sources or supplied by other modules)
-If `sourceURL` is specified, `downloadData("LandRCBM_fireRisk", "C:/Users/docaron/Documents/repos")` may be sufficient.
+If `sourceURL` is specified, `downloadData("LandRCBM_fireRisk", "..")` may be sufficient.
 
 Run `fireSense_burnProbability` or `scfm_burnProbability` before `LandRCBM_fireRisk`
 so that `sim$burnProbability` is available when `calculateFireRisk` runs.
@@ -71,7 +70,7 @@ so that `sim$burnProbability` is available when `calculateFireRisk` runs.
 Table \@ref(tab:moduleInputs-LandRCBM-fireRisk) shows the full list of module inputs.
 
 ```{r moduleInputs-LandRCBM-fireRisk, echo = FALSE, eval = TRUE, message = FALSE, warning = FALSE}
-df_inputs <- SpaDES.core::moduleInputs("LandRCBM_fireRisk", "C:/Users/docaron/Documents/repos")
+df_inputs <- SpaDES.core::moduleInputs("LandRCBM_fireRisk", "..")
 knitr::kable(df_inputs,
              caption = "List of (ref:LandRCBM-fireRisk) input objects and their description.") |>
   kableExtra::kable_styling(latex_options = "scale_down", full_width = TRUE)
@@ -81,7 +80,7 @@ Summary of user-visible parameters (Table \@ref(tab:moduleParams-LandRCBM-fireRi
 
 
 ```{r moduleParams-LandRCBM-fireRisk, echo = FALSE, eval = TRUE, message = FALSE, warning = FALSE}
-df_params <- SpaDES.core::moduleParams("LandRCBM_fireRisk", "C:/Users/docaron/Documents/repos")
+df_params <- SpaDES.core::moduleParams("LandRCBM_fireRisk", "..")
 knitr::kable(df_params, caption = "List of (ref:LandRCBM-fireRisk) parameters and their description.") |>
   kableExtra::kable_styling(latex_options = "scale_down", full_width = TRUE)
 ```
@@ -104,7 +103,7 @@ per-year Monte Carlo estimate, not an exact probability, and does not capture
 spatial dependence between pixels).
 
 ```{r moduleOutputs-LandRCBM-fireRisk, echo = FALSE, eval = TRUE, message = FALSE, warning = FALSE}
-df_outputs <- SpaDES.core::moduleOutputs("LandRCBM_fireRisk", "C:/Users/docaron/Documents/repos")
+df_outputs <- SpaDES.core::moduleOutputs("LandRCBM_fireRisk", "..")
 knitr::kable(df_outputs, caption = "List of (ref:LandRCBM-fireRisk) outputs and their description.") |>
   kableExtra::kable_styling(latex_options = "scale_down", full_width = TRUE)
 ```

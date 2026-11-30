@@ -1,0 +1,24 @@
+
+name: Render module Rmd
+
+on:
+  pull_request:
+    branches: [main, development]
+  push:
+    branches: [main, development]
+    paths:
+      - .github/workflows/render-module-rmd.yaml
+      - LandRCBM_fireRisk.Rmd
+      - LandRCBM_fireRisk.R
+  workflow_dispatch:
+
+jobs:
+  render-module-rmd:
+    permissions:
+      contents: write
+    uses: PredictiveEcology/actions/.github/workflows/render-module-rmd.yaml@main
+    with:
+      module: LandRCBM_fireRisk
+    secrets:
+      DOCS_BOT_KEY: ${{ secrets.DOCS_BOT_KEY }}
+
