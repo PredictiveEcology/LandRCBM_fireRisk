@@ -61,7 +61,7 @@ so that `sim$burnProbability` is available when `calculateFireRisk` runs.
 
 Table \@ref(tab:moduleInputs-LandRCBM-fireRisk) shows the full list of module inputs.
 
-<table class="table" style="color: black; margin-left: auto; margin-right: auto;">
+<table class="table" style="margin-left: auto; margin-right: auto;">
 <caption>(\#tab:moduleInputs-LandRCBM-fireRisk)(\#tab:moduleInputs-LandRCBM-fireRisk)List of (ref:LandRCBM-fireRisk) input objects and their description.</caption>
  <thead>
   <tr>
@@ -102,7 +102,7 @@ Table \@ref(tab:moduleInputs-LandRCBM-fireRisk) shows the full list of module in
 Summary of user-visible parameters (Table \@ref(tab:moduleParams-LandRCBM-fireRisk))
 
 
-<table class="table" style="color: black; margin-left: auto; margin-right: auto;">
+<table class="table" style="margin-left: auto; margin-right: auto;">
 <caption>(\#tab:moduleParams-LandRCBM-fireRisk)(\#tab:moduleParams-LandRCBM-fireRisk)List of (ref:LandRCBM-fireRisk) parameters and their description.</caption>
  <thead>
   <tr>
@@ -112,6 +112,7 @@ Summary of user-visible parameters (Table \@ref(tab:moduleParams-LandRCBM-fireRi
    <th style="text-align:left;"> min </th>
    <th style="text-align:left;"> max </th>
    <th style="text-align:left;"> paramDesc </th>
+   <th style="text-align:left;"> cacheKey </th>
   </tr>
  </thead>
 <tbody>
@@ -122,6 +123,7 @@ Summary of user-visible parameters (Table \@ref(tab:moduleParams-LandRCBM-fireRi
    <td style="text-align:left;"> NA </td>
    <td style="text-align:left;"> NA </td>
    <td style="text-align:left;"> Describes the simulation time at which the first fire-risk estimate should occur. </td>
+   <td style="text-align:left;"> TRUE </td>
   </tr>
   <tr>
    <td style="text-align:left;"> .runInterval </td>
@@ -130,6 +132,7 @@ Summary of user-visible parameters (Table \@ref(tab:moduleParams-LandRCBM-fireRi
    <td style="text-align:left;"> NA </td>
    <td style="text-align:left;"> NA </td>
    <td style="text-align:left;"> Years between fire-risk estimates. `NA` estimates once, at `.runInitialTime`. Each estimate uses that year's ignition/spread covariates and model predictions, held fixed across all `nIterations` draws. </td>
+   <td style="text-align:left;"> TRUE </td>
   </tr>
   <tr>
    <td style="text-align:left;"> .useCache </td>
@@ -138,6 +141,7 @@ Summary of user-visible parameters (Table \@ref(tab:moduleParams-LandRCBM-fireRi
    <td style="text-align:left;"> NA </td>
    <td style="text-align:left;"> NA </td>
    <td style="text-align:left;"> Should caching of events or module be used? </td>
+   <td style="text-align:left;"> TRUE </td>
   </tr>
 </tbody>
 </table>
@@ -159,7 +163,7 @@ supplied `burnProbability`) for how to interpret it (in particular, it is a
 per-year Monte Carlo estimate, not an exact probability, and does not capture
 spatial dependence between pixels).
 
-<table class="table" style="color: black; margin-left: auto; margin-right: auto;">
+<table class="table" style="margin-left: auto; margin-right: auto;">
 <caption>(\#tab:moduleOutputs-LandRCBM-fireRisk)(\#tab:moduleOutputs-LandRCBM-fireRisk)List of (ref:LandRCBM-fireRisk) outputs and their description.</caption>
  <thead>
   <tr>
