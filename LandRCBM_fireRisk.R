@@ -4,8 +4,9 @@ defineModule(sim, list(
   description = "",
   keywords = "",
   authors = c(
-    person("Dominique", "Caron",  email = "dominique.caron@nrcan-rncan.gc.ca", role = c("aut", "cre")),
-    person("Susan",     "Murray", email = "murray.e.susan@gmail.com",          role = c("ctb"))
+    person("Céline",    "Boisvenue", email = "celine.boisvenue@nrcan-rncan.gc.ca", role = c("ctb", "cre")),
+    person("Dominique", "Caron",     email = "dominique.caron@nrcan-rncan.gc.ca",  role = c("aut")),
+    person("Susan",     "Murray",    email = "murray.e.susan@gmail.com",           role = c("ctb"))
   ),
   childModules = character(0),
   version = list(LandRCBM_fireRisk = "0.0.0.9000"),
