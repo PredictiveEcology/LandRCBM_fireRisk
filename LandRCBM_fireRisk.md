@@ -1,7 +1,7 @@
 ---
 title: "LandRCBM_fireRisk Manual"
 subtitle: "v.0.0.0.9000"
-date: "Last updated: 2026-11-30"
+date: "Last updated: 2026-12-07"
 output:
   bookdown::html_document2:
     toc: true
@@ -29,7 +29,7 @@ always_allow_html: true
 
 #### Authors:
 
-Dominique Caron <dominique.caron@nrcan-rncan.gc.ca> [aut, cre], Susan Murray <murray.e.susan@gmail.com> [ctb]
+Céline Boisvenue <celine.boisvenue@nrcan-rncan.gc.ca> [ctb, cre], Dominique Caron <dominique.caron@nrcan-rncan.gc.ca> [aut], Susan Murray <murray.e.susan@gmail.com> [ctb]
 <!-- ideally separate authors with new lines, '\n' not working -->
 
 ## Module Overview
