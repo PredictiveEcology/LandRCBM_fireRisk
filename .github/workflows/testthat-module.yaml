@@ -1,0 +1,23 @@
+
+name: testthat-module
+
+on:
+  pull_request:
+    branches: [main, development]
+  push:
+    branches: [main, development]
+
+jobs:
+  testthat-module:
+    uses: PredictiveEcology/actions/.github/workflows/testthat-module.yaml@main
+    with:
+      module: LandRCBM_fireRisk
+      extra-config: >-
+        [
+        {"config":{"os":"windows-latest","r":"release"}},
+        {"config":{"os":"macOS-latest",  "r":"release"}}
+        ]
+      extra-packages: |
+        PredictiveEcology/SpaDES.project@development
+      coverage: false
+
