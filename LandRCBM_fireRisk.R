@@ -24,7 +24,8 @@ defineModule(sim, list(
                                  "`.runInitialTime`. Each estimate uses that year's ignition/spread",
                                  "covariates and model predictions, held fixed across all `nIterations` draws.")),
     defineParameter(".useCache", "logical", FALSE, NA, NA,
-                    "Should caching of events or module be used?")
+                    "Should caching of events or module be used?"),
+    defineParameter(".studyAreaExpectsBuffer", "numeric", 0, 0, NA, "Study area buffer distance required to prevent edge effects")
   ),
   inputObjects = bindrows(
     expectsInput("burnProbability", "SpatRaster", sourceURL = NA,
